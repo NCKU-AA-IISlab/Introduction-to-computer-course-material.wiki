@@ -31,7 +31,7 @@ Now you don't need a monitor!!
 
 you will see image.png here. scp to you local computer, you will see the image on desktop by the following command.
 
->     **Laptop** $ scp ubuntu@192.168.xx.xx:~/image.png ~/Desktop 
+>     Laptop $ scp ubuntu@192.168.xx.xx:~/image.png ~/Desktop 
 #### 6). GPIO
 	$ sudo apt-get update
 	$ sudo apt-get install python-rpi.gpio
