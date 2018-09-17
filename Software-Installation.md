@@ -1,4 +1,4 @@
-#### 6)   ROS
+#### 6)   ROS 
 	1. Merge with Duckieware
 
 		$ git clone https://github.com/duckietown/Software.git duckietown
