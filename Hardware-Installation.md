@@ -2,7 +2,8 @@
 
 2).burn the image
 https://www.ev3dev.org/docs/tutorials/writing-sd-card-image-ubuntu-disk-image-writer/
-*Login in: 	  * 
+
+*Login in: 	 
     * account: ubuntu
     * password: ubuntu
 
