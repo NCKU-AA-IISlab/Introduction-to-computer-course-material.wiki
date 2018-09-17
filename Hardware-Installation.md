@@ -13,7 +13,7 @@ password: ubuntu
 3. wifi set up (pi3 build-in XDD)
 >     $ source duckiebot_wifi_install.h
 4. change host name
->>     $ sudo nano /etc/hosts
+>     $ sudo nano /etc/hosts
 >      sunnybot
 >     $ sudo nano /etc/hostname 
 >     sunnybot
