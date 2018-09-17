@@ -31,4 +31,20 @@ password: ubuntu
         you will see image.png here. scp to you local computer, you will see the image on desktop by the following command.
 	Laptop $ scp ubuntu@192.168.xx.xx:~/image.png ~/Desktop 
 
+#### 6). GPIO
+	$ sudo apt-get update
+	$ sudo apt-get install python-rpi.gpio
+    I2C (already installed)
+	$ sudo nano /etc/modules
+	add ln:
+ 		i2c-dev        
+	$sudo apt-get install python-smbus
+	$sudo apt-get install i2c-tools
 
+Reference :
+
+LED
+http://atceiling.blogspot.com/2014/01/raspberry-pipythonled.html
+GPIOzero
+https://gpiozero.readthedocs.io/en/stable/recipes.html
+	
