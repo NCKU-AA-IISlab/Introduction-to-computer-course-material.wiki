@@ -1,3 +1,5 @@
 Welcome to the Introduction-to-computer-course-material wiki!
-For now, it is only for testing.
-Edit~~ 122345
+*  [Hardware Installation](https://github.com/NCKU-AA-IISlab/Introduction-to-computer-course-material/wiki/Hardware-Installation)
+*  [Software Installation](https://github.com/NCKU-AA-IISlab/Introduction-to-computer-course-material/wiki/Software-Installation)
+*  [Camera Calibration](https://github.com/NCKU-AA-IISlab/Introduction-to-computer-course-material/wiki/Camera-Calibration)
+
